@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nama Kamu — Portfolio</title>
+  <meta name="description" content="Portfolio Nama Kamu — IT Support / DevOps / Web Developer. Projects, skills, contact." />
+  <link rel="stylesheet" href="styles.css">
+  <!-- Optional: favicon -->
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1><a href="#">Nama Kamu</a></h1>
+        <p class="muted">IT Support • Automation • Web Dev</p>
+      </div>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Halo, saya <span class="accent">Nama Kamu</span></h2>
+          <p class="lead">Saya bekerja sebagai IT Support — automatisasi tugas, monitoring infrastruktur, dan membangun tool internal untuk meningkatkan produktivitas tim.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">Lihat Project</a>
+            <a href="#contact" class="btn btn-ghost">Hubungi</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <!-- Ganti src ke foto kamu atau avatar -->
+          <img src="https://placehold.co/320x320?text=Your+Photo" alt="Foto Nama Kamu" class="avatar">
+          <div class="card-info">
+            <h3>Posisi: IT Support</h3>
+            <p>Lokasi: Jakarta, Indonesia</p>
+            <p><strong>Email:</strong> nama@domain.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="muted">Beberapa project & tools yang saya bangun untuk pekerjaan IT dan automasi.</p>
+
+        <div class="grid projects-grid">
+          <!-- Project card template (duplikat & edit) -->
+          <article class="card">
+            <img src="https://placehold.co/600x360?text=Project+1" alt="Project 1 screenshot" class="card-img">
+            <div class="card-body">
+              <h3>Dashboard Network Monitor</h3>
+              <p class="muted small">Node.js, Express, Vanilla JS — monitoring IP & device di LAN, lookup MAC vendor.</p>
+              <div class="card-actions">
+                <a href="#" target="_blank" rel="noopener" class="link">Demo</a>
+                <a href="#" target="_blank" rel="noopener" class="link">Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://placehold.co/600x360?text=Project+2" alt="Project 2" class="card-img">
+            <div class="card-body">
+              <h3>Auto Password Rotation (LAPS)</h3>
+              <p class="muted small">PowerShell + Active Directory integration untuk rotasi password local admin.</p>
+              <div class="card-actions">
+                <a href="#" class="link">Detail</a>
+                <a href="#" class="link">Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://placehold.co/600x360?text=Project+3" alt="Project 3" class="card-img">
+            <div class="card-body">
+              <h3>Skrip Auto Deployment</h3>
+              <p class="muted small">PowerShell & Bash scripts untuk deployment cepat aplikasi internal.</p>
+              <div class="card-actions">
+                <a href="#" class="link">Detail</a>
+                <a href="#" class="link">Repo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill">
+            <h4>Monitoring & Alerting</h4>
+            <p class="muted small">Zabbix, Prometheus, Grafana, Log aggregation</p>
+          </div>
+          <div class="skill">
+            <h4>Automation</h4>
+            <p class="muted small">PowerShell, Bash, Ansible, scripting</p>
+          </div>
+          <div class="skill">
+            <h4>Web</h4>
+            <p class="muted small">Node.js, Express, React, vanilla JS</p>
+          </div>
+          <div class="skill">
+            <h4>Networking</h4>
+            <p class="muted small">TCP/IP, DHCP, DNS, Wi-Fi, routing basics</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about-inner">
+        <div>
+          <h2 class="section-title">About Me</h2>
+          <p>Saya berpengalaman mengelola infrastruktur jaringan dan workstation di lingkungan perusahaan. Minat khusus: automasi tugas berulang, membangun dashboard monitoring, dan mempercepat troubleshooting dengan tooling internal.</p>
+          <p class="muted small">Tertarik berkolaborasi? cek project atau kontak saya di bawah.</p>
+        </div>
+        <div class="cta-card">
+          <h3>Butuh bantuan IT?</h3>
+          <p class="muted small">Saya bisa bantu setup monitoring, automasi patching, dan membuat tools internal.</p>
+          <a href="#contact" class="btn">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section alt">
+      <div class="container contact-inner">
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <p class="muted">Email: <a href="mailto:nama@domain.com">nama@domain.com</a></p>
+          <p class="muted">GitHub: <a href="https://github.com/username" target="_blank">@username</a></p>
+          <p class="muted">LinkedIn: <a href="#" target="_blank">linkedin.com/in/username</a></p>
+        </div>
+
+        <form id="contactForm" class="contact-form" onsubmit="return submitForm(event)">
+          <label>
+            <span>Nama</span>
+            <input id="cname" type="text" placeholder="Nama lengkap" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input id="cemail" type="email" placeholder="email@domain.com" required>
+          </label>
+          <label>
+            <span>Pesan</span>
+            <textarea id="cmessage" rows="4" placeholder="Tulis pesan..." required></textarea>
+          </label>
+          <div><button class="btn" type="submit">Kirim</button></div>
+          <div id="formMsg" class="muted small" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Nama Kamu — Built with ❤️ • <a href="https://github.com/username" target="_blank">GitHub</a></small>
+    </div>
+  </footer>
+
+<script>
+  // small JS untuk interaksi form & tahun otomatis
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function submitForm(e) {
+    e.preventDefault();
+    const name = document.getElementById('cname').value.trim();
+    const email = document.getElementById('cemail').value.trim();
+    const message = document.getElementById('cmessage').value.trim();
+    const msgEl = document.getElementById('formMsg');
+
+    // simple client-side validation
+    if (!name || !email || !message) {
+      msgEl.textContent = 'Lengkapi semua field.';
+      return false;
+    }
+
+    // untuk GitHub Pages statis — kamu bisa pakai Formspree / EmailJS / Netlify forms
+    msgEl.textContent = 'Terima kasih! Pesanmu tersimpan (demo).';
+    // reset form
+    e.target.reset();
+    return false;
+  }
+</script>
+</body>
+</html>
